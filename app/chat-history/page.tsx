@@ -26,6 +26,7 @@ export default function ChatHistoryPage() {
         <ScrollArea className="h-[calc(100vh-120px)]">
           {chatHistory.map((chat) => (
             <Card
+              // key={chat.id}
               key={chat.id}
               className="mb-4 hover:shadow-lg transition-shadow duration-200"
             >
