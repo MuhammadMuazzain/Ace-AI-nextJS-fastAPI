@@ -52,6 +52,7 @@ export function Chat() {
         });
       }
 
+      // setIsStreaming(false);
       setIsStreaming(false);
     }
   };
